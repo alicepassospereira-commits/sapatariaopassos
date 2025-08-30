@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sapataria Passos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>Sapataria Passos</header>
+  
+  <nav>
+    <button onclick="showTab('orcamentos')" class="active">Orçamentos</button>
+    <button onclick="showTab('consertos')">Consertos</button>
+    <button onclick="showTab('prontos')">Prontos</button>
+    <button onclick="showTab('agenda')">Agenda do Dia</button>
+  </nav>
+
+  <!-- Orçamentos -->
+  <div id="orcamentos" class="tab" style="display:block;">
+    <h3>Novo Orçamento</h3>
+    <input id="nome" placeholder="Nome do cliente">
+    <input id="telefone" placeholder="Telefone">
+    <input id="valor" type="number" placeholder="Valor do conserto">
+    <select id="pagamento">
+      <option value="pago">Pago</option>
+      <option value="entrada">Entrada</option>
+    </select>
+    <input id="entrada" type="number" placeholder="Valor de entrada (se houver)">
+    <input id="data" type="date">
+    <textarea id="descricao" placeholder="Descrição do serviço"></textarea>
+    <button class="action" onclick="salvarOrcamento()">Salvar Orçamento</button>
+  </div>
+
+  <!-- Consertos a Fazer -->
+  <div id="consertos" class="tab">
+    <h3>Consertos a Fazer</h3>
+    <div id="lista-consertos"></div>
+  </div>
+
+  <!-- Prontos -->
+  <div id="prontos" class="tab">
+    <h3>Consertos Prontos</h3>
+    <div id="lista-prontos"></div>
+  </div>
+
+  <!-- Agenda do Dia -->
+  <div id="agenda" class="tab">
+    <h3>Agenda do Dia</h3>
+    <div id="lista-agenda"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
